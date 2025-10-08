@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@action-test-ash17290/ui':
-        specifier: ^0.0.2
+        specifier: 0.0.2
         version: 0.0.2
       '@action-test-ash17290/web':
         specifier: ^0.1.3
