@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@action-test-ash17290/ui':
-        specifier: 0.0.2
-        version: 0.0.2
+        specifier: 1.0.0
+        version: 1.0.0
       '@action-test-ash17290/web':
         specifier: 0.1.3
         version: 0.1.3
@@ -22,6 +22,9 @@ packages:
 
   '@action-test-ash17290/ui@0.0.2':
     resolution: {integrity: sha512-Q4GwQg4z67iw/rqZI8eP5IyDrcdQBO85RNQ4Vsz6tRS2nqGVPVrzHwxjkEQS9BhvvD9wz3ko+ZKKR2TsRmASGA==}
+
+  '@action-test-ash17290/ui@1.0.0':
+    resolution: {integrity: sha512-0vcY6zYCWEpLF36jB40nIV/+bkPPabtBU4Uit4NptL8NRb8ZrmPOV/C6SNk/SKyDk+ffV/ObxtTdlW0YDtJVYA==}
 
   '@action-test-ash17290/web@0.1.3':
     resolution: {integrity: sha512-wzmHimsoeiH4rhegY3FFIJLQ71WgJSf7rwGiDAcHoRyjK5H+DES9PvoEtFviDTt99/DDdBROhbDyAEHHUYJAhw==}
@@ -299,6 +302,11 @@ packages:
 snapshots:
 
   '@action-test-ash17290/ui@0.0.2':
+    dependencies:
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
+  '@action-test-ash17290/ui@1.0.0':
     dependencies:
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
